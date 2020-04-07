@@ -1,6 +1,6 @@
 # Dependencies
 sudo yum groupinstall "Development Tools"
-sudod yum install pcre-devel openssl-devel
+sudo yum install pcre-devel openssl-devel
 
 # Downloading from https://nginx.org/download/
 wget https://nginx.org/download/nginx-1.14.2.tar.gz
